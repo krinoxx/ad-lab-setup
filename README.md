@@ -17,7 +17,7 @@ Todo pasa en un entorno aislado, con usuarios y contraseñas inventados para el 
 
 ## La red del lab
 
-<img src="img/red.svg" width="100%" alt="Topología: DC01, PC01, PC02 y Kali en una red host-only aislada">
+<img src="img/red.svg" width="100%" alt="Topología: DC01, PC01 y PC02 en el dominio lab.local, y Kali fuera del dominio, conectados a la red host-only VMnet2">
 
 ## Usuarios
 
