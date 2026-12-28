@@ -2,7 +2,7 @@
 
 # Active Directory Home Lab
 
-Monté este laboratorio en local, con VMware, para aprender a atacar y defender Active Directory a mi ritmo. Aquí documento cada ataque de principio a fin: por qué funciona, los comandos que lancé, lo que saqué y cómo se cierra la puerta.
+Monté este laboratorio en local, con VMware, para atacar Active Directory y ver cómo se defiende. Aquí documento cada ataque de principio a fin: por qué funciona, los comandos que lancé, lo que saqué y cómo se cierra la puerta.
 
 Todo pasa en un entorno aislado, con usuarios y contraseñas inventados para el lab. Nada de esto se toca fuera de aquí: estas técnicas solo se usan en sistemas propios o con permiso por escrito.
 
